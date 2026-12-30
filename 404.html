@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moved to Hampton HR Services</title>
+<meta name="robots" content="noindex">
+<script>
+(function () {
+  var map = {"/": "/", "/about.html": "/about.html", "/services.html": "/employers.html", "/jobs.html": "/recruiting.html", "/contact.html": "/contact.html", "/privacy.html": "/privacy.html", "/sample-hiring-kit.html": "/sample-hiring-kit.html", "/employers.html": "/employers.html", "/job-seekers.html": "/", "/recruiting.html": "/recruiting.html", "/hr-self-check.html": "/employers.html", "/index.html": "/"};
+  var p = location.pathname.replace(/\/+$/, '') || '/';
+  if (p !== '/' && !/\.[a-z0-9]+$/i.test(p)) p = p + '.html';
+  var t = map[p] || '/';
+  location.replace('https://hamptonhrservices.com' + t + location.search + location.hash);
+})();
+</script>
+</head>
+<body>
+<p>Hampton Hires is now Hampton HR Services. Go to <a href="https://hamptonhrservices.com/">hamptonhrservices.com</a>.</p>
+</body>
+</html>
